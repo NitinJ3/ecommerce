@@ -1,0 +1,185 @@
+/* admin/panel.css */
+
+/* Reset some default styles */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    min-height :100vh;
+}
+
+/* Main page wrapper */
+.main_page {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Left selection tab */
+.selection_tab {
+    width: 220px;
+    background-color: #2f3e46;
+    display: flex;
+    flex-direction: column;
+    padding-top: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+/* Links as buttons */
+.selection_tab a {
+    text-decoration: none;
+    color: #ffffff;
+    padding: 15px 20px;
+    margin: 5px 10px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+/* Hover effect */
+.selection_tab a:hover {
+    background-color: #52796f;
+    transform: translateX(5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* Active page link style (you can toggle with blade if needed) */
+.selection_tab a.active {
+    background-color: #84a98c;
+}
+
+/* Right section */
+.section {
+    flex: 1;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column; /* keep top_bar, content, form vertically stacked */
+    padding: 20px;
+}
+
+/* Top bar above section */
+.top_bar {
+    height: 60px;
+    background-color: #52796f;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 20px;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+.top_bar p {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+.top_bar form {
+    margin: 0;
+}
+.top_bar button {
+    padding: 8px 18px;
+    background-color: #ef4444; /* red */
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+/* Content area inside section */
+.section_content {
+    display: flex;
+    flex-wrap: wrap; /* wrap to next line if screen is small */
+    gap: 20px;
+    justify-content: flex-start; /* align cards to left */
+    margin-bottom: 20px; /* spacing before the form */
+}
+
+.card {
+    background-color: #ffffff;
+    width: 200px; /* prevent shrinking too much */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    height: 75px;
+}
+
+
+/* Card text */
+.card p {
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 10px;
+    margin:0px
+}
+
+/* Card number */
+.card h3 {
+    font-size: 25px;
+    color: #2f3e46;
+    margin: 0;
+}
+
+#user_name,#product_id{
+    font-weight: bold;
+}
+
+/* product card needs more height */
+.pcard {
+    background-color: #ffffff;
+    width: 200px; /* prevent shrinking too much */
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    /* height: 200px; */
+    padding: 10px;
+}
+
+/* Style for CSV upload form */
+.upload_csv {
+    background-color: #ffffff;
+    padding: 15px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    margin: 20px auto; /* center horizontally */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Label style */
+.upload_csv label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #333333;
+}
+
+/* File input style */
+.upload_csv input[type="file"] {
+    display: block;
+    width: 100%;
+    padding: 6px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+}
+
+/* Submit button style */
+.upload_csv button {
+    background-color: #52796f;
+    color: #ffffff;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}

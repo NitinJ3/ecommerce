@@ -1,0 +1,154 @@
+/* Navbar container */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #6599ce; /* Slightly softer than #2c3e50 */
+    padding: 15px 30px;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* subtle shadow */
+    border-radius: 0 0 10px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo / Site Name */
+.navbar .logo p {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    color: #a6ff00; /* golden accent */
+    letter-spacing: 1px;
+     cursor: pointer;
+}
+
+/* Search form */
+.navbar .search-form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar .search-form input {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 250px;
+    transition: all 0.3s ease;
+}
+
+.navbar .search-form input:focus {
+    box-shadow: 0 0 8px #f39c12;
+}
+
+.navbar .search-form button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: #f39c12; /* golden accent */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar .search-form button:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+/* Nav actions (cart + logout) */
+.navbar .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Cart icon */
+.navbar .cart-icon {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.3s ease;
+}
+
+.navbar .cart-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Logout button */
+.navbar .logout-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: #c0392b;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar .logout-btn:hover {
+    background-color: #e74c3c;
+    transform: scale(1.05);
+}
+
+.order_btn {
+    background-color: #0d3b66;  /* dark blue */
+    color: #fff;                 /* white text */
+    border: none;                /* remove default border */
+    padding: 8px 16px;           /* comfortable padding */
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;          /* slightly rounded corners */
+    cursor: pointer;             /* pointer on hover */
+    transition: background-color 0.3s ease; /* smooth hover effect */
+}
+
+.order_btn:hover {
+    background-color: #092b4a;   /* darker shade on hover */
+}
+.main {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    width: 600px; /* adjust as needed */
+    background-color: #f8f8f8;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.order-row {
+    margin-bottom: 15px;
+}
+
+.order-row p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.cancel-btn {
+    background-color: #0d3b66; /* dark blue */
+    color: #fff;
+    border: none;
+    padding: 6px 12px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cancel-btn:hover {
+    background-color: #092b4a; /* darker blue on hover */
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 15px 0;
+}

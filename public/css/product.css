@@ -1,0 +1,268 @@
+  body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: #f4f6f9;
+        margin: 0;
+        padding: 0;
+    }
+
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #6599ce; /* Slightly softer than #2c3e50 */
+    padding: 15px 30px;
+    color: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* subtle shadow */
+    border-radius: 0 0 10px 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+/* Logo / Site Name */
+.navbar .logo p {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    color: #a6ff00; /* golden accent */
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* Search form */
+.navbar .search-form {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.navbar .search-form input {
+    padding: 8px 12px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    width: 250px;
+    transition: all 0.3s ease;
+}
+
+.navbar .search-form input:focus {
+    box-shadow: 0 0 8px #f39c12;
+}
+
+.navbar .search-form button {
+    padding: 8px 16px;
+    border-radius: 20px;
+    border: none;
+    background-color: #f39c12; /* golden accent */
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar .search-form button:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+/* Nav actions (cart + logout) */
+.navbar .nav-actions {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Cart icon */
+.navbar .cart-icon {
+    width: 35px;
+    height: 35px;
+    transition: transform 0.3s ease;
+}
+
+.navbar .cart-icon:hover {
+    transform: scale(1.1);
+}
+
+/* Logout button */
+.navbar .logout-btn {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 20px;
+    background-color: #c0392b;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.navbar .logout-btn:hover {
+    background-color: #e74c3c;
+    transform: scale(1.05);
+}
+
+ .product_view {
+        max-width: 900px;
+        margin: 60px auto;
+        background: #ffffff;
+        border-radius: 12px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+        padding: 40px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .product_view h2 {
+        grid-column: span 2;
+        font-size: 28px;
+        margin-bottom: 10px;
+        color: #222;
+        text-align: center;
+    }
+
+    .product_view img {
+        width: 100%;
+        border-radius: 10px;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+    }
+
+    .product_view img:hover {
+        transform: scale(1.05);
+    }
+
+    .product_details {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .product_details p {
+        font-size: 16px;
+        color: #555;
+        line-height: 1.6;
+    }
+
+    .price {
+        font-size: 22px;
+        font-weight: bold;
+        color: #2c7be5;
+    }
+
+    form {
+        margin-top: 15px;
+        display: flex;
+        gap: 10px;
+        align-items: center;
+    }
+
+    input[type="number"] {
+        width: 70px;
+        padding: 8px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    button {
+        background: #2c7be5;
+        color: white;
+        border: none;
+        padding: 10px 18px;
+        border-radius: 6px;
+        cursor: pointer;
+        font-size: 14px;
+        transition: background 0.3s ease;
+    }
+
+    button:hover {
+        background: #1a5ed9;
+    }
+
+    @media (max-width: 768px) {
+        .product_view {
+            grid-template-columns: 1fr;
+            padding: 25px;
+        }
+
+        .product_view h2 {
+            grid-column: span 1;
+        }
+    }
+    /* Main Image */
+.image_gallery .main_image {
+    width:100%;
+    height: 300px;
+    border-radius: 10px;
+    object-fit: contain;
+    transition: all 0.3s ease;
+    
+}
+
+/* Thumbnail container */
+.thumbnails {
+    justify-content: center;
+    display: flex;
+    margin-top: 10px;
+    gap: 10px;
+   
+}
+
+/* Individual thumbnails */
+.thumbnails .thumb_image {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: border 0.3s ease;
+}
+
+.thumbnails .thumb_image:hover,
+.thumbnails .thumb_image.active {
+    border: 2px solid #2c7be5; /* highlight selected thumbnail */
+}
+
+.success_msg {
+    position: fixed;                /* Fix on screen */
+    top: 20px;                      /* Distance from top */
+    left: 30%;                      /* Center horizontally */
+    padding: 10px 20px;             /* Compact padding */
+    background-color: #4CAF50;      /* Green for success */
+    color: white;                   /* Text color */
+    font-size: 14px;                /* Slightly smaller text */
+    text-align: center;             /* Center text */
+    border-radius: 6px;             /* Rounded corners */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    line-height: 1.2;               /* Tighter height */
+    opacity: 1;                     /* Start visible */
+    transition: opacity 0.5s ease;  /* Smooth fade-out */
+    z-index: 9999;                  /* Always on top */
+    animation: slideDown 0.5s ease;
+    width: 500px;
+}
+
+
+ @keyframes slideDown {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.order_btn {
+    background-color: #0d3b66;  /* dark blue */
+    color: #fff;                 /* white text */
+    border: none;                /* remove default border */
+    padding: 8px 16px;           /* comfortable padding */
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 4px;          /* slightly rounded corners */
+    cursor: pointer;             /* pointer on hover */
+    transition: background-color 0.3s ease; /* smooth hover effect */
+}
+
+.order_btn:hover {
+    background-color: #092b4a;   /* darker shade on hover */
+}

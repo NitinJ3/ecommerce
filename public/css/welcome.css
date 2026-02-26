@@ -1,0 +1,129 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    text-align: center;
+    background: white;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+.welcome_img{
+    height: 200px;
+    width: 400px;
+    display: block;
+    border: 1px rgb(160, 160, 223) solid;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+h1 {
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 30px;
+    margin: 10px;
+    text-decoration: none;
+    color: white;
+    background: #3490dc;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #2779bd;
+}
+
+.signup {
+    background: #38c172;
+}
+
+.signup:hover {
+    background: #2f9e5f;
+}
+
+
+
+.form-container {
+    width: 350px;
+}
+
+form {
+    margin-top: 20px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #3490dc;
+    box-shadow: 0 0 5px rgba(52, 144, 220, 0.4);
+}
+
+.full-btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+}
+
+.bottom-text {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.bottom-text a {
+    color: #3490dc;
+    text-decoration: none;
+}
+
+.bottom-text a:hover {
+    text-decoration: underline;
+}
+
+.password-group {
+    position: relative;
+   width: 100%;
+}
+
+.password-group input {
+    width: 100%;
+    /* padding: 10px 40px 10px 10px;  */
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.password-group .toggle-password {
+    position: absolute;
+    top: 40%;
+    right: 8px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;
+}
